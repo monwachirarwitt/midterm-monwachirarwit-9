@@ -1,3 +1,4 @@
+
 import axios from "axios";
 import { useState } from "react";
 import useUserStore from "../stores/userStore";
@@ -66,7 +67,7 @@ function Login() {
 
                 ></input>
 
-                <button className="bg-amber-300 py-1 mt-3 rounded-2xl cursor-pointer hover:bg-rose-400 transition-all duration-150">
+                <button className="bg-gray-700 py-1 mt-3 rounded-2xl cursor-pointer hover:bg-rose-400 transition-all duration-150">
                     Login
                 </button>
             </form>

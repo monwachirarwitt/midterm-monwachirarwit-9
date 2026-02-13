@@ -2,7 +2,7 @@ import React from 'react'
 
 function Register() {
   return (
-    <div className='w-full h-full bg-amber-200'>
+    <div className='w-full h-full bg-cyan-200'>
         <div className="min-h-screen bg-gray-50 flex justify-center items-center p-4">
       <form
 
@@ -52,7 +52,7 @@ function Register() {
         ></input>
 
 
-        <button className="bg-amber-300 py-1 mt-3 rounded-2xl cursor-pointer hover:bg-rose-400 transition-all duration-150">
+        <button className="bg-gray-500 py-1 mt-3 rounded-2xl cursor-pointer hover:bg-rose-400 transition-all duration-150">
           Register
         </button>
       </form>

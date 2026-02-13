@@ -13,10 +13,7 @@ function TodolistPage() {
     useEffect(() => {
         getUser()
 
-
     }, [])
-
-
     async function getUser() {
 
         try {
@@ -30,8 +27,6 @@ function TodolistPage() {
         }
 
     }
-
-
     async function getUseradd() {
 
         try {
@@ -48,10 +43,6 @@ function TodolistPage() {
         catch (err) {
         }
     }
-
-
-
-
   
         async function getUserdelete(todoId) {
 
@@ -68,20 +59,20 @@ function TodolistPage() {
 
 
 
-
-
-
     return (
         <div className="min-h-screen flex justify-center items-center p-4 bg-gray-400">
             <div className="bg-gray-600 p-6 rounded-md w-full max-w-md flex flex-col">
 
                 <div className="text-3xl"><h1>My Todo</h1></div>
+                <br />
                 <div>
                     <input type="text" className='border-2 bg-amber-100' onChange={(event) => setcontent(event.target.value)} />
-                    <button className='bg-amber-200 border-2  'onClick={getUseradd} >add</button>
+                    <button className='bg-gray-600 border-2 w-30 rounded-2xl  ml-2 'onClick={getUseradd} >add</button>
 
-                    <button className='text-2xl ml-4 bg-green-300 border-2 ref rounded-2xl '>x</button>
+        
                 </div>
+
+                <br />
 
                 {list.map((el) => (
                     <div className='w-5xl h-10'>
@@ -91,7 +82,7 @@ function TodolistPage() {
                         
                                            
                         
-                        <button className='text-1xl w-40 ml-4 bg-green-300 border-2 ref rounded-2xl '  onClick={()=>getUserdelete(el.id)}  >deleted</button>  </p>
+                        <button className='text-1xl w-40 ml-4 bg-gray-200 border-2 ref rounded-2xl '  onClick={()=>getUserdelete(el.id)}  >deleted</button>  </p>
 
                     </div>
                 ))}
